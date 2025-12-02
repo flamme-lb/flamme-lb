@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLAMME — Scented Candles</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">FLAMME</div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#collection">Candles</a>
+            <a href="#about">About</a>
+            <a href="#gifts">Occasions</a>
+            <a href="#contact">Order</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="nav-mobile" id="navMobile">
+        <a href="#home">Home</a>
+        <a href="#collection">Candles</a>
+        <a href="#about">About</a>
+        <a href="#gifts">Occasions</a>
+        <a href="#contact">Order</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">Hand-poured scented candles</p>
+            <h1>FLAMME — little fires for cozy moments.</h1>
+            <p class="hero-text">
+                Scented candles, made in small batches and sold piece by piece.
+                Soft fragrances, warm light, and simple designs — perfect for gifts or your own space.
+            </p>
+            <div class="hero-actions">
+                <a href="#collection" class="btn primary">View candles</a>
+                <a href="#contact" class="btn ghost">How to order</a>
+            </div>
+            <div class="hero-note">
+                ✨ Price range: <strong>4 – 10$</strong> per candle arrangement. DM on Instagram to order.
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="candle-card">
+                <div class="candle-photo"></div>
+                <h3>Vanilla Cloud</h3>
+                <p>Warm vanilla • soft musk</p>
+                <p class="price">$5.00</p>
+                <button class="btn small" data-product="Vanilla Cloud">Add to favorites</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection -->
+    <section class="section" id="collection">
+        <div class="section-header">
+            <h2>Candle collection</h2>
+            <p>
+                Each piece is sold individually — mix and match scents, sizes, and colors the way you like.
+            </p>
+        </div>
+
+        <div class="grid">
+            <article class="card">
+                <h3>Mini Glow</h3>
+                <p class="card-note">Perfect small gift</p>
+                <p class="card-text">
+                    Tiny scented candle ideal for mini gifts, goodie bags, or thank-you tokens.
+                    Available in several cozy scents.
+                </p>
+                <p class="price">Approx. $4–$5</p>
+                <button class="btn small" data-product="Mini Glow">I like this</button>
+            </article>
+
+            <article class="card">
+                <h3>Signature Jar</h3>
+                <p class="card-note">Most popular</p>
+                <p class="card-text">
+                    Classic scented candle in a simple jar — perfect for bedrooms, desks,
+                    or coffee corners.
+                </p>
+                <p class="price">Approx. $6–$8</p>
+                <button class="btn small" data-product="Signature Jar">I like this</button>
+            </article>
+
+            <article class="card">
+                <h3>Statement Candle</h3>
+                <p class="card-note">For special corners</p>
+                <p class="card-text">
+                    Bigger or more artistic pieces, beautiful for shelves, trays, or decor setups.
+                </p>
+                <p class="price">Approx. $8–$10</p>
+                <button class="btn small" data-product="Statement Candle">I like this</button>
+            </article>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+        <div class="section-header">
+            <h2>About FLAMME</h2>
+        </div>
+        <div class="about-layout">
+            <div class="about-text">
+                <p>
+                    FLAMME started with a simple idea: small candles that actually feel
+                    special — whether you’re gifting them or keeping them for yourself.
+                </p>
+                <p>
+                    Each piece is hand-poured and scented with care, then sold individually so
+                    you can choose exactly what you want: one candle, two, a small mix, or a full set.
+                </p>
+                <ul class="pill-list">
+                    <li>Scented candles only</li>
+                    <li>Sold piece by piece</li>
+                    <li>affordable candle gift </li>
+                    <li>Perfect for gifts & decor</li>
+                </ul>
+            </div>
+            <div class="about-highlight">
+                <p class="quote">
+                    “A small candle, a big shift in how your space feels.”
+                </p>
+                <p class="quote-note">
+                    — flamme_lb
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Occasions / Gift ideas -->
+    <section class="section" id="gifts">
+        <div class="section-header">
+            <h2>Ideas for gifting</h2>
+            <p>Even if you sell per piece, each candle can become a small, thoughtful gift.</p>
+        </div>
+
+        <div class="grid">
+            <article class="card card-horizontal">
+                <div class="card-body">
+                    <h3>Single-candle gift</h3>
+                    <p class="card-note">Simple & sweet</p>
+                    <p class="card-text">
+                        One scented candle with a ribbon or simple packaging. Perfect for teachers,
+                        coworkers, or small “thinking of you” gestures.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card card-horizontal">
+                <div class="card-body">
+                    <h3>Mix-your-own duo</h3>
+                    <p class="card-note">You choose the scents</p>
+                    <p class="card-text">
+                        Let customers pick two different scents for a small duo —
+                        ideal for birthdays, Christmas, or home visits.
+                    </p>
+                </div>
+            </article>
+
+            <article class="card card-horizontal">
+                <div class="card-body">
+                    <h3>Custom mini bundle</h3>
+                    <p class="card-note">For events</p>
+                    <p class="card-text">
+                        Several mini candles ordered together for baby showers,
+                        engagements, or special occasions. You can discuss details by DM.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact / Ordering -->
+    <section class="section section-alt" id="contact">
+        <div class="section-header">
+            <h2>How to order</h2>
+            <p>
+                Orders are handled directly through Instagram. Send a DM and we’ll confirm
+                scent, size, quantity, and price.
+            </p>
+        </div>
+
+        <div class="contact-layout">
+            <form class="contact-form">
+                <label>
+                    Name
+                    <input type="text" placeholder="Your name" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" placeholder="you@example.com" required>
+                </label>
+
+                <label>
+                    Message
+                    <textarea rows="4" placeholder="Tell us what you’re looking for ✨" required></textarea>
+                </label>
+
+                <button type="submit" class="btn primary full-width">Send message (demo)</button>
+                <p class="contact-note">
+                    This form is just a demo on the website. For real orders, please DM us on Instagram.
+                </p>
+            </form>
+
+            <div class="contact-info">
+                <h3>Let’s talk candles</h3>
+                <p>
+                    Have a specific vibe in mind? Need mini gifts? Want to see available pieces?
+                    Reach out and we’ll send you options.
+                </p>
+                <p class="contact-detail">
+                    Instagram: <a href="https://www.instagram.com/flamme_lb" target="_blank">@flamme_lb</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> FLAMME · Scented candles · Follow us on <a href="https://www.instagram.com/flamme_lb" target="_blank">@flamme_lb</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
